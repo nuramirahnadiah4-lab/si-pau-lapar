@@ -1,0 +1,26 @@
+:root{--bg:#d9f0ea;--card:#fff;--ink:#23403c;--accent:#e2557a;--track:#c4ded8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#132a28;--card:#1f3d3a;--ink:#eaf7f3;--accent:#ff86a5;--track:#35544f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#132a28;--card:#1f3d3a;--ink:#eaf7f3;--accent:#ff86a5;--track:#35544f;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;text-align:center}
+main{max-width:520px;margin:auto;padding:20px}
+h1{margin:0 0 12px}
+.track{height:18px;background:var(--track);border-radius:9px;overflow:hidden}
+#fill{height:100%;width:0;background:var(--accent);transition:width .3s}
+#say{min-height:4.5em;margin:14px 0;padding:14px;background:var(--card);border-radius:18px;display:flex;align-items:center;justify-content:center}
+#pau{width:200px;height:170px;margin:10px auto 24px;position:relative;background:#fff6e6;border:4px solid #7a5542;border-radius:50% 50% 45% 45%/62% 62% 38% 38%;transition:transform .25s}
+.eye{position:absolute;top:75px;width:16px;height:20px;border-radius:50%;background:#3b2a22;left:55px}.eye+.eye{left:129px}
+.cheek{position:absolute;top:100px;left:28px;width:28px;height:15px;border-radius:50%;background:#ffabb9}.cheek.r{left:136px}
+#mouth{position:absolute;top:106px;left:82px;width:28px;height:14px;background:#8c3b46;border-radius:0 0 28px 28px}
+#pau.chew #mouth{height:28px;border-radius:50%}
+#pau.full .eye{height:5px;top:84px}
+.food{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--track);border-radius:16px;padding:10px 14px;cursor:pointer;min-width:90px}
+button span{display:block;font-size:2rem}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:3px solid var(--accent)}
+button:disabled{opacity:.4;cursor:default}
+#again,#snd{margin-top:16px}
+#pau.talk #mouth{animation:talk .25s infinite alternate}
+@keyframes talk{from{height:6px}to{height:26px;border-radius:50%}}

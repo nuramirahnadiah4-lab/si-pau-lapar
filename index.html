@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Si Pau Lapar</title>
+<meta name="description" content="Game haiwan peliharaan maya dalam Bahasa Melayu. Beri makan Si Pau, seekor pau comel, sehingga kenyang untuk dapatkan kata-kata semangat.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Si Pau Lapar</h1>
+<div class="track"><div id="fill" role="progressbar" aria-label="Tahap kenyang" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></div>
+<div id="say" aria-live="polite">Saya lapar! Suapkan saya, boleh?</div>
+<div id="pau" role="img" aria-label="Si Pau"><i class="eye"></i><i class="eye"></i><i class="cheek"></i><i class="cheek r"></i><i id="mouth"></i></div>
+<div class="food">
+<button data-v="25"><span>🍚</span>Nasi</button>
+<button data-v="20"><span>🍗</span>Ayam</button>
+<button data-v="10"><span>🍎</span>Epal</button>
+<button data-v="15"><span>🍰</span>Kek</button>
+</div>
+<button id="again" hidden>Main lagi</button>
+<button id="snd">🔊 Bunyi hidup</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
